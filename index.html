@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contta | Novo Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen bg-slate-950 font-sans text-white">
+
+  <!-- Cabeçalho -->
+  <header class="flex items-center justify-between bg-blue-950 px-5 py-4">
+    <h2 class="text-2xl font-bold">Con<span class="text-orange-500">tta</span></h2>
+    <a href="#" class="flex items-center gap-3">
+      <span>Perfil</span>
+      <span class="flex h-10 w-10 items-center justify-center rounded-full border-2 border-blue-800 bg-blue-900 font-bold text-orange-500">A</span>
+    </a>
+  </header>
+
+  <div class="flex flex-col md:flex-row">
+
+    <!-- Menu lateral -->
+    <aside class="bg-blue-950 p-4 md:w-52 md:min-h-[calc(100vh-72px)]">
+      <nav class="flex flex-wrap justify-center gap-2 md:flex-col">
+        <a href="#" class="rounded-full bg-blue-900 px-5 py-2 text-center hover:bg-blue-800">Início</a>
+        <a href="#" class="rounded-full bg-blue-700 px-5 py-2 text-center font-bold text-orange-400">Cadastrar</a>
+        <a href="#" class="rounded-full bg-blue-900 px-5 py-2 text-center hover:bg-blue-800">Histórico</a>
+        <a href="#" class="rounded-full bg-blue-900 px-5 py-2 text-center hover:bg-blue-800">Meta</a>
+        <a href="#" class="rounded-full bg-blue-900 px-5 py-2 text-center hover:bg-blue-800">Evolução</a>
+        <a href="#" class="rounded-full bg-blue-900 px-5 py-2 text-center hover:bg-blue-800 md:mt-16">Sair</a>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="flex-1 p-5 md:p-10">
+      <h1 class="mb-6 text-2xl font-bold">Novo <span class="text-orange-500">Cadastro</span></h1>
+
+      <form action="#" class="grid max-w-3xl gap-5 md:grid-cols-2">
+
+        <div>
+          <label for="mes" class="mb-1 block text-sm text-slate-300">Mês</label>
+          <select id="mes" name="mes" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white focus:outline-none focus:ring-2 focus:ring-orange-500 [&>option]:bg-blue-950">
+            <option value="">Selecione o mês</option>
+            <option>Janeiro</option><option>Fevereiro</option><option>Março</option>
+            <option>Abril</option><option>Maio</option><option>Junho</option>
+            <option>Julho</option><option>Agosto</option><option>Setembro</option>
+            <option>Outubro</option><option>Novembro</option><option>Dezembro</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="salario" class="mb-1 block text-sm text-slate-300">Salário</label>
+          <input id="salario" name="salario" type="number" min="0" step="0.01" placeholder="R$ 0,00" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+
+        <div>
+          <label for="categoria1" class="mb-1 block text-sm text-slate-300">Categoria 1</label>
+          <select id="categoria1" name="categoria1" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white focus:outline-none focus:ring-2 focus:ring-orange-500 [&>option]:bg-blue-950">
+            <option value="">Selecione a categoria</option>
+            <option>Moradia</option><option>Alimentação</option><option>Transporte</option>
+            <option>Saúde</option><option>Educação</option><option>Lazer</option><option>Outros</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="categoria2" class="mb-1 block text-sm text-slate-300">Categoria 2</label>
+          <select id="categoria2" name="categoria2" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white focus:outline-none focus:ring-2 focus:ring-orange-500 [&>option]:bg-blue-950">
+            <option value="">Selecione a categoria</option>
+            <option>Moradia</option><option>Alimentação</option><option>Transporte</option>
+            <option>Saúde</option><option>Educação</option><option>Lazer</option><option>Outros</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="gasto1" class="mb-1 block text-sm text-slate-300">Valor gasto (categoria 1)</label>
+          <input id="gasto1" name="gasto1" type="number" min="0" step="0.01" placeholder="R$ 0,00" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+
+        <div>
+          <label for="gasto2" class="mb-1 block text-sm text-slate-300">Valor gasto (categoria 2)</label>
+          <input id="gasto2" name="gasto2" type="number" min="0" step="0.01" placeholder="R$ 0,00" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+
+        <div>
+          <label for="total" class="mb-1 block text-sm text-slate-300">Valor total gasto</label>
+          <input id="total" name="total" type="number" min="0" step="0.01" placeholder="R$ 0,00" required class="w-full rounded-full bg-blue-900 px-5 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+
+        <button type="submit" class="rounded-full bg-orange-500 px-6 py-3 font-bold text-slate-950 hover:bg-orange-400 md:col-span-2 md:justify-self-start md:px-16">
+          Salvar cadastro
+        </button>
+
+      </form>
+    </main>
+  </div>
+
+</body>
+</html>
